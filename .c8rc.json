@@ -1,0 +1,19 @@
+{
+  "all": true,
+  "src": ["src"],
+  "include": ["src/**/*.ts", "src/**/*.tsx"],
+  "exclude": [
+    "src/ui/**",
+    "src/state/**",
+    "src/imaging/compose.ts",
+    "src/transport/ble.ts",
+    "src/transport/nfc.ts",
+    "src/transport/channel.ts",
+    "src/core/types.ts"
+  ],
+  "reporter": ["text"],
+  "check-coverage": true,
+  "lines": 95,
+  "functions": 95,
+  "branches": 85
+}

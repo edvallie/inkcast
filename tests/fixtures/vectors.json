@@ -1,0 +1,21 @@
+{
+  "black": {
+    "length": 120002,
+    "crc": 0,
+    "sha256": "d8641f454de0a3e93092d48d21a2487ec09f158e5d05aaeffd8539b3d1d1bedc",
+    "chunkPacketsSha256": "aa127944905dece4464e1e650e5b21d0e304479d893518d8c9dc8f41faed015b"
+  },
+  "white": {
+    "length": 120004,
+    "crc": 20993,
+    "sha256": "727640c0818c6b2323cf681c87e6464ad9e2671c1eb71ddaf44290e01b170b9a",
+    "chunkPacketsSha256": "a3ffeb0ec38b4faca6dca3c6edd2edccab582287688a2dd3f1266ba48d28e23d"
+  },
+  "noise": {
+    "length": 711773,
+    "crc": 24896,
+    "sha256": "28fb5e0947153b0da0f9cda0ab7281efa0a1b5de6d05657bba8018435fcf0127",
+    "chunkPacketsSha256": "411ed6c42c8fbcfc103ecf0fd6e545ccec45030e79da69139f3ad7b5d10ff497"
+  },
+  "openSession": "052101020001021b0200000000010a110a0f08031004180520022800300138ea0f1001"
+}

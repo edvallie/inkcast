@@ -1,0 +1,5 @@
+android
+.expo
+.local
+package-lock.json
+coverage
