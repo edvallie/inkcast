@@ -4,6 +4,14 @@ Inkcast is an Android app for sending pictures to e-ink devices, verified as wor
 Reflection frame. Pick a photo, see how it will look in the panel's own inks, and send it straight
 from your phone over Bluetooth. It needs no account, cloud service or Wi-Fi.
 
+<p>
+  <img src="docs/screenshots/main.jpg" width="250" alt="A painting previewed in the display's inks, with rotation and fit controls below">
+  <img src="docs/screenshots/sending.jpg" width="250" alt="The send page, 61% of the way through sending the painting">
+  <img src="docs/screenshots/dark.jpg" width="250" alt="The main screen in the dark theme">
+</p>
+
+<sub>Picture: _Landscape with Wheat Sheaves and Rising Moon_, Vincent van Gogh, 1889 (public domain).</sub>
+
 ## Features
 
 - **True preview.** The preview is built from the same dithered pixels that get sent.
